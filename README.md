@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:*Sujan S* | | **Reg. No.:*26018145* | |
+| **Name:*Sujan S*** | | **Reg. No.:*26018145** | |
 
 
 ## AIM
